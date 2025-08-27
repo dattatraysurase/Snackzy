@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Comic+Relief:wght@400;700&family=Engagement&family=Kaushan+Script&family=Mrs+Sheppards&family=Oswald:wght@200..700&family=Pacifico&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Yesteryear&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 40px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.logo{
+  padding: 5px 20px;
+  font-size: 22px;
+  color: orangered;
+  /* background-color: orangered; */
+   font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nav-links {
+  width: 50vw;
+  /* background-color: aqua; */
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  /* gap: 50px; */
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  font-size: 19px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+   font-family: "Neuton", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.nav-links a:hover {
+  color: orangered; 
+}
+
+
+.cart-count {
+  background: #eee;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #333;
+}
+
+
+.search-container{
+    height: 100vh;
+    width: 100vw;
+    background-color: whitesmoke;
+    display: flex;
+   justify-content: center;
+}
+
+.search-input{
+    margin-top: 50px;
+}
+
+.search-input input{
+    height: 50px;
+    width: 50vw;
+    outline: none;
+    padding: 0 10px;
+    font-size: 17px;
+}
+
+#search-bar{
+    height: 50px;
+    width: 3vw;
+    border-bottom-right-radius: 24px;
+    border-top-right-radius: 24px;
+    margin-left: 0;
+
+}
